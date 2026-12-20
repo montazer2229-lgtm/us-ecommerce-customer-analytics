@@ -1,0 +1,8 @@
+# Raw data files (too large for GitHub; see data/README.md)
+data/*
+!data/README.md
+*.csv
+
+# Secrets and local settings
+.env
+*.log
